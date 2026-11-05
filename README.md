@@ -53,4 +53,4 @@ Set `GEMINI_API_KEY` in the GitHub `production` environment or in local `.env`. 
 
 ### Manual GitHub digest
 
-Start the `Digest CI and daily delivery` workflow manually from the repository's Actions tab. The same SQLite cache is restored and updated as for the scheduled run.
+Start the `Databricks Digest` workflow manually from the repository's Actions tab. The same SQLite cache is restored and updated as for the scheduled run.
